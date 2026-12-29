@@ -63,16 +63,26 @@ curl -X POST https://api.venomtechwrld.name.ng/check/status \
   -d '{"number":"+1234567890"}'
 ```
 
-## Free API key
+## Free — no API key
 
-Developer access uses a **free API key**, so your usage is protected and limits are fair for everyone. To get API access, contact **[api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng)** or see the [API documentation](https://api.venomtechwrld.name.ng).
+The API is **completely free: no API key, no signup.** Just send the number:
+
+```bash
+curl -X POST https://api.venomtechwrld.name.ng/check/status \
+  -H "content-type: application/json" \
+  -d '{"number":"+1234567890"}'
+```
+
+Fair-use limits only, to prevent abuse: 30 requests/minute per IP and
+10 requests/minute per number checked. Questions:
+**[api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng)** or see the
+[API documentation](https://api.venomtechwrld.name.ng).
 
 ## Rules of use
 
 - Use a full international number with country code, for example `+1234567890`.
 - Only check numbers you own or have permission to check.
 - Do not use this API to harass, spam or mass-report other people.
-- Keep your API key private — never publish it in client-side code or public repositories.
 
 ## Use 𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑
 
