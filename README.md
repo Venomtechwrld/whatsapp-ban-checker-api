@@ -93,6 +93,9 @@ Developer access uses a **free API key**, so your usage is protected and limits 
 
 - **Emoji ID Studio** — premium emoji & sticker IDs for Telegram: [@custom_emoji_id_robot](https://t.me/custom_emoji_id_robot)
 - **NOVA** — our WhatsApp bot project: [github.com/Venomtechwrld/NOVA](https://github.com/Venomtechwrld/NOVA)
+- **Website Scraper Bot** — browser-visible website content from Telegram *(in development)*
+- **Angel Rina** — friendly Telegram assistant bot *(coming soon)*
+- **Domain services & WhatsApp/Telegram tools** — check, app, API, pair, CDN and download
 - **All services:** [venomtechwrld.name.ng](https://venomtechwrld.name.ng)
 
 ---
