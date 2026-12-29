@@ -1,15 +1,12 @@
 <div align="center">
 
-# 𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑 API
+<h1>𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑 API</h1>
 
-### WhatsApp Account Status API by VENOM TECH WRLD
+<h3>WhatsApp Account Status API by VENOM TECH WRLD</h3>
 
-One focused API. One job, done well: **check the account status of a WhatsApp number.**
+<p>One focused API. One job, done well: <strong>check the account status of a WhatsApp number.</strong></p>
 
-[![API Docs](https://img.shields.io/badge/API_DOCUMENTATION-2563EB?style=for-the-badge)](https://api.venomtechwrld.name.ng)
-[![Check a Number](https://img.shields.io/badge/CHECK_A_NUMBER-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white)](https://check.venomtechwrld.name.ng)
-[![Telegram Bot](https://img.shields.io/badge/TELEGRAM_BOT-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/venom_mod_bot)
-[![Mini App](https://img.shields.io/badge/MINI_APP-7C3AED?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/venom_mod_bot/check)
+<a href="https://api.venomtechwrld.name.ng"><img alt="API Docs" src="https://img.shields.io/badge/API_DOCUMENTATION-2563EB?style=for-the-badge"></a> <a href="https://check.venomtechwrld.name.ng"><img alt="Check a Number" src="https://img.shields.io/badge/CHECK_A_NUMBER-16A34A?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white"></a> <a href="https://t.me/venom_mod_bot"><img alt="Telegram Bot" src="https://img.shields.io/badge/TELEGRAM_BOT-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a> <a href="https://t.me/venom_mod_bot/check"><img alt="Mini App" src="https://img.shields.io/badge/MINI_APP-7C3AED?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a>
 
 </div>
 
