@@ -93,7 +93,6 @@ Developer access uses a **free API key**, so your usage is protected and limits 
 
 - **Emoji ID Studio** — premium emoji & sticker IDs for Telegram: [@custom_emoji_id_robot](https://t.me/custom_emoji_id_robot)
 - **NOVA** — our WhatsApp bot project: [github.com/Venomtechwrld/NOVA](https://github.com/Venomtechwrld/NOVA)
-- **Venom Editz** — peak edits daily: [@editzby.venom](https://www.tiktok.com/@editzby.venom)
 - **All services:** [venomtechwrld.name.ng](https://venomtechwrld.name.ng)
 
 ---
