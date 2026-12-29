@@ -6,7 +6,7 @@
 
 <p>One focused API. One job, done well: <strong>check the account status of a WhatsApp number.</strong></p>
 
-<a href="https://api.venomtechwrld.name.ng"><img alt="API Docs" src="https://img.shields.io/badge/API_DOCUMENTATION-2563EB?style=for-the-badge"></a> <a href="https://check.venomtechwrld.name.ng"><img alt="Check a Number" src="https://img.shields.io/badge/CHECK_A_NUMBER-2563EB?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white"></a> <a href="https://t.me/venom_mod_bot"><img alt="Telegram Bot" src="https://img.shields.io/badge/TELEGRAM_BOT-2563EB?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a> <a href="https://t.me/venom_mod_bot/check"><img alt="Mini App" src="https://img.shields.io/badge/MINI_APP-2563EB?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a>
+<a href="https://github.com/Venomtechwrld/whatsapp-ban-checker-api"><img alt="API Docs" src="https://img.shields.io/badge/API_DOCUMENTATION-2563EB?style=for-the-badge"></a> <a href="https://check.venomtechwrld.name.ng"><img alt="Check a Number" src="https://img.shields.io/badge/CHECK_A_NUMBER-2563EB?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white"></a> <a href="https://t.me/venom_mod_bot"><img alt="Telegram Bot" src="https://img.shields.io/badge/TELEGRAM_BOT-2563EB?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a> <a href="https://t.me/venom_mod_bot/check"><img alt="Mini App" src="https://img.shields.io/badge/MINI_APP-2563EB?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a>
 
 </div>
 
@@ -20,7 +20,7 @@ This is the same checker that powers **𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂�
 
 ## Quick start
 
-**Documentation:** [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng)
+**Documentation:** [github.com/Venomtechwrld/whatsapp-ban-checker-api](https://github.com/Venomtechwrld/whatsapp-ban-checker-api) · Full project: [github.com/Venomtechwrld/venom-ban-checker](https://github.com/Venomtechwrld/venom-ban-checker)
 
 ```http
 POST https://api.venomtechwrld.name.ng/check/status
@@ -76,7 +76,7 @@ curl -X POST https://api.venomtechwrld.name.ng/check/status \
 Fair-use limits only, to prevent abuse: 30 requests/minute per IP and
 10 requests/minute per number checked. Questions:
 **[api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng)** or see the
-[API documentation](https://api.venomtechwrld.name.ng).
+[API documentation on GitHub](https://github.com/Venomtechwrld/whatsapp-ban-checker-api).
 
 ## Rules of use
 
