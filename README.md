@@ -6,7 +6,7 @@
 
 <p>One focused API. One job, done well: <strong>check the account status of a WhatsApp number.</strong></p>
 
-<a href="https://api.venomtechwrld.name.ng"><img alt="API Docs" src="https://img.shields.io/badge/API_DOCUMENTATION-2563EB?style=for-the-badge"></a> <a href="https://check.venomtechwrld.name.ng"><img alt="Check a Number" src="https://img.shields.io/badge/CHECK_A_NUMBER-16A34A?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white"></a> <a href="https://t.me/venom_mod_bot"><img alt="Telegram Bot" src="https://img.shields.io/badge/TELEGRAM_BOT-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a> <a href="https://t.me/venom_mod_bot/check"><img alt="Mini App" src="https://img.shields.io/badge/MINI_APP-7C3AED?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a>
+<a href="https://api.venomtechwrld.name.ng"><img alt="API Docs" src="https://img.shields.io/badge/API_DOCUMENTATION-2563EB?style=for-the-badge"></a> <a href="https://check.venomtechwrld.name.ng"><img alt="Check a Number" src="https://img.shields.io/badge/CHECK_A_NUMBER-2563EB?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white"></a> <a href="https://t.me/venom_mod_bot"><img alt="Telegram Bot" src="https://img.shields.io/badge/TELEGRAM_BOT-2563EB?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a> <a href="https://t.me/venom_mod_bot/check"><img alt="Mini App" src="https://img.shields.io/badge/MINI_APP-2563EB?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a>
 
 </div>
 
