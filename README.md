@@ -63,9 +63,9 @@ curl -X POST https://api.venomtechwrld.name.ng/check/status \
   -d '{"number":"+1234567890"}'
 ```
 
-## Free — no API key
+## Free — optional free API key
 
-The API is **completely free: no API key, no signup.** Just send the number:
+The API is **completely free: no key required, no signup to check.** Just send the number. For a higher limit, [sign in with Google or email](https://api.venomtechwrld.name.ng/dashboard) to get a free API key.
 
 ```bash
 curl -X POST https://api.venomtechwrld.name.ng/check/status \
