@@ -1,110 +1,101 @@
-# 𝐕𝐄𝐍𝐎𝐌༞𝐓𝐄𝐂𝐇-𝐖𝐑𝐋𝐃 · WhatsApp Ban Checker
+<div align="center">
 
+# 𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑 API
 
+### WhatsApp Account Status API by VENOM TECH WRLD
 
-[**Open the live VENOM BAN CHECKER**](https://venomtechwrld.github.io/whatsapp-ban-checker-api/)
+One focused API. One job, done well: **check the account status of a WhatsApp number.**
 
+[![API Docs](https://img.shields.io/badge/API_DOCUMENTATION-2563EB?style=for-the-badge)](https://api.venomtechwrld.name.ng)
+[![Check a Number](https://img.shields.io/badge/CHECK_A_NUMBER-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white)](https://check.venomtechwrld.name.ng)
+[![Telegram Bot](https://img.shields.io/badge/TELEGRAM_BOT-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/venom_mod_bot)
+[![Mini App](https://img.shields.io/badge/MINI_APP-7C3AED?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/venom_mod_bot/check)
 
+</div>
 
-This repository contains the GitHub Pages frontend and documentation for the existing hosted status API. Browser requests use a Manus proxy because the upstream API does not accept browser CORS preflight requests.
+---
 
+## What it does
 
+Send a full international WhatsApp number and get its account status back — whether the number is on WhatsApp, whether the account is active or restricted, and the status details your app needs to show a clear result to your users.
 
-- Upstream: `https://wastatus-8mg57tmn.manus.space/v1/status`
-- 
-- Browser proxy: `https://venompx-gjgfathg.manus.space/api/status`
-- 
+This is the same checker that powers **𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑** on Telegram, the web and Android.
 
+## Quick start
 
-The site prefills `+2348123456789` as an example but sends no request on load. A lookup is sent only after a visitor presses **CHECK STATUS**. The page renders all returned fields, unknown/null values and errors, and preserves raw JSON.
-
-
-
-## Request
-
-
-
-Send an international number you own or are authorized to check:
-
-
+**Documentation:** [api.venomtechwrld.name.ng](https://api.venomtechwrld.name.ng)
 
 ```http
-
-POST https://wastatus-8mg57tmn.manus.space/v1/status
-
+POST https://api.venomtechwrld.name.ng/check/status
 Content-Type: application/json
-
 ```
-
-
 
 ```json
-
-{ "number": "+<country-code><phone-number>" }
-
+{ "number": "+1234567890" }
 ```
 
+### JavaScript
 
-
-For browser use, POST the same JSON to the proxy. It forwards to the fixed upstream URL.
-
-
-
-## Observed success fields
-
-
-
-Observed in a successful permanent-ban response; not every response is guaranteed to contain every field:
-
-
-
-- Top-level: `ok`, `phone`, `result`, `requestId`
-- 
-- `phone`: `valid`, `input`, `e164`, `country`, `callingCode`, `nationalNumber`, `type`
-- 
-- `result`: `number`, `status`, `isBanned`, `isNeedOfficialWa`, `banInfo`
-- 
-- `result.banInfo`: `banType`, `violationType`, `violationReason`, `canAppeal`, `banTime`, `banDate`, `appealStatus`, `appealCreatedAt`
-- 
-
-
-## Validation
-
-
-
-A missing `number` was observed as HTTP `422`:
-
-
-
-```json
-
-{"ok":false,"error":{"code":"missing_number","message":"Provide an international phone number with its country calling code."},"requestId":"<request-id>"}
-
+```js
+const res = await fetch("https://api.venomtechwrld.name.ng/check/status", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ number: "+1234567890" }),
+});
+const data = await res.json();
+console.log(data);
 ```
 
+### Python
 
+```python
+import requests
 
-Invalid numbers have also returned code `invalid_phone_number`. Inspect actual error bodies rather than assuming a fixed shape.
+res = requests.post(
+    "https://api.venomtechwrld.name.ng/check/status",
+    json={"number": "+1234567890"},
+)
+print(res.json())
+```
 
+### cURL
 
+```bash
+curl -X POST https://api.venomtechwrld.name.ng/check/status \
+  -H "Content-Type: application/json" \
+  -d '{"number":"+1234567890"}'
+```
 
-## Proxy and responsible use
+## Free API key
 
+Developer access uses a **free API key**, so your usage is protected and limits are fair for everyone. To get API access, contact **[api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng)** or see the [API documentation](https://api.venomtechwrld.name.ng).
 
+## Rules of use
 
-The proxy accepts `POST /api/status`, allows CORS from the GitHub Pages origin, limits bodies to 8 KB, and times out upstream requests after 30 seconds. It does not persist or log request bodies. CORS is not authentication or abuse prevention.
+- Use a full international number with country code, for example `+1234567890`.
+- Only check numbers you own or have permission to check.
+- Do not use this API to harass, spam or mass-report other people.
+- Keep your API key private — never publish it in client-side code or public repositories.
 
+## Use 𝐕𝐄𝐍𝐎𝐌 𝐁𝐀𝐍 𝐂𝐇𝐄𝐂𝐊𝐄𝐑
 
+| Where | Link |
+|---|---|
+| 🌐 Website | [check.venomtechwrld.name.ng](https://check.venomtechwrld.name.ng) |
+| 🤖 Telegram bot | [@venom_mod_bot](https://t.me/venom_mod_bot) |
+| 📱 Telegram Mini App | [Open Mini App](https://t.me/venom_mod_bot/check) |
+| 📲 Android app | [app.venomtechwrld.name.ng](https://app.venomtechwrld.name.ng) · [Download latest app](https://check.venomtechwrld.name.ng/download) |
+| 📣 Official channel | [@number_venom](https://t.me/number_venom) |
+| ✉️ API support | [api@venomtechwrld.name.ng](mailto:api@venomtechwrld.name.ng) |
+| ✉️ Support | [support@venomtechwrld.name.ng](mailto:support@venomtechwrld.name.ng) |
 
-Only check numbers you own or have permission to check. Avoid bulk requests and publishing personal results. This independent project by **𝐕𝐄𝐍𝐎𝐌༞𝐓𝐄𝐂𝐇-𝐖𝐑𝐋𝐃** is not affiliated with WhatsApp or Meta; its responses are not official determinations or appeal decisions.
+## More from VENOM TECH WRLD
 
+- **Emoji ID Studio** — premium emoji & sticker IDs for Telegram: [@custom_emoji_id_robot](https://t.me/custom_emoji_id_robot)
+- **NOVA** — our WhatsApp bot project: [github.com/Venomtechwrld/NOVA](https://github.com/Venomtechwrld/NOVA)
+- **Venom Editz** — peak edits daily: [@editzby.venom](https://www.tiktok.com/@editzby.venom)
+- **All services:** [venomtechwrld.name.ng](https://venomtechwrld.name.ng)
 
+---
 
-Updates: [official channel](https://t.me/number_venom) · [owner](https://t.me/mr_darkvenom)
-
-
-
-
-
-
-
+*This independent project by **VENOM TECH WRLD** is not affiliated with WhatsApp or Meta.*
